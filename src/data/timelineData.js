@@ -1,12 +1,87 @@
 export const timelineData = [
   {
-    year: '2023',
+    year: '2027',
     events: [
       {
-        date: 'Later on',
-        title: 'Những điều trước mắt',
-        description: 'Ò trc mắt là 1 khởi đầu mới với Mun trong năm nay. Mun luôn mong Pou có thể ở bên Mun nhớ. Anh yêu em <3'
+        date: '27 Feb',
+        title: '5 năm yêu nhau, và cũng là ngày cưới chính thức của mình',
+        description: 'Dù mình đã (sẽ) tổ chức ở Việt Nam trước nhưng mình vẫn muốn lấy ngày này để kỉ niệm đám cưới trùng với ngày bắt đầu iu nhau. Rất dễ nhớ hi hi'
+      }
+    ]
+  },
+  {
+    year: '2026',
+    events: [
+      {
+        date: '27 Dec',
+        title: 'Mình chính thức vìa một nhà',
+        description: 'Trong 1 tháng nứa, mình sẽ chính thức về một nhà yay. 1 đám cưới chắc cũng to :v sẽ đc tổ chức ở Việt Nam'
       },
+      {
+        date: 'Nov',
+        title: 'Peo vìa VN',
+        description: 'Óe là bây giờ rùi nè. Thế là Peo nghỉ việc ở chỗ nè, quay lại Théa yay. Rùi Peo về VN, Peo đón sinh nhật ở nhà sau 6 năm. Peo cố gắng giữ gìn sức khỏe đừng để tụt cân nhớ. Mou đang ở Caton 1 mình nhớ Peo nhém'
+      },
+      {
+        date: '24 Aug',
+        title: 'Sinh nhật Mou',
+        description: 'Sinh nhật có 2 đứa hí hí. Thật sự lúc đó Mou ko ước ti nhưng 4 ngày sau RH ở Dassault liên lạc lại yay. Mọi thứ có vẻ may mắn hơn với 2 đứa khi Peo vìa hehe'
+      },
+      {
+        date: 'Aug',
+        title: 'Pi chính thức chuyển về ổ Gấu Cachan',
+        description: 'Vậy là Pi chính thức chuyển về ổ Gấu hí hí. Đấy là lúc mờ Mou thấy nhẹ nhàng nhất, dù mình chưa vượt qua được giai đoạn khó khăn nhưng Tou Pou me donne la force kissie <3'
+      },
+      {
+        date: 'Jul',
+        title: 'Mou thuyết trình ở Sheraton Hà Nội',
+        description: 'Một năm khó khăn với Mou. Giai đoạn đó thật sự Mou rất mệt mỏi, chắc Pi cũng rất mệt mỏi, Mou cáu gắt nhiều, mọi thứ không như ý muốn. Nhưng Mou đã có lần đầu được làm Speaker, thuyết trình về Kubernetes.'
+      },
+      {
+        date: 'Feb',
+        title: 'Dạm ngõ ở Lạng Sơn',
+        description: 'Thế là mình đã đặt một chân để về một nhà. Nhà Peo tổ chức dạm ngõ to nhất Lạng Sơn, nhà Mou lên Lạng Sơn xin cô Peo vìa.'
+      }
+    ]
+  },
+  {
+    year: '2025',
+    events: [
+      {
+        date: 'Sep',
+        title: 'Pi chuyển lên Paris',
+        description: 'Ò Pi chuyển Paris với Mou nè. Rùi ba sang, mình đi Thụy Sĩ.'
+      },
+      {
+        date: 'Jul',
+        title: 'Ổ Gấu Cachan',
+        description: 'Thế là mình chính thức có ổ Gấu nè hí hí. Ổ Gấu chưa toa lém nhưng ấm cùng he he.'
+      },
+      {
+        date: 'Mar',
+        title: 'Lễ tốt nghiệp Lyon',
+        description: 'Mình sang Lyon làm lễ tốt nghiệp cho pé Mou nè hihi'
+      }
+    ]
+  },
+  {
+    year: '2024',
+    events: [
+      {
+        date: 'Dec',
+        title: 'Sang Rotterdam',
+        description: 'Mình sang Rotterdam chỗ Trê nè, ăn lẩu Tàu hong hí hí'
+      },
+      {
+        date: '24 Jun',
+        title: 'Mou tốt nghiệp INSA Lyon',
+        description: 'É Mou bảo vệ ở Lyon, trở thành Mou kỹ sư hihi'
+      }
+    ]
+  },
+  {
+    year: '2023',
+    events: [
       {
         date: 'Oct',
         title: 'Gặp bố mẹ Pou',

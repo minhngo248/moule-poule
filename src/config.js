@@ -1,0 +1,1 @@
+export const TIMELINE_EVENTS_PER_PAGE = 10;
