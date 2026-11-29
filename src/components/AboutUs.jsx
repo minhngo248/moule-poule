@@ -1,3 +1,5 @@
+import { aboutImages } from '../data/imageData';
+
 const AboutUs = () => {
   return (
     <section id="aboutUs">
@@ -10,7 +12,7 @@ const AboutUs = () => {
             </div>
             <div className="photo">
               <img
-                src="https://love-site.s3.eu-west-3.amazonaws.com/photo_Panh.jpg"
+                src={aboutImages.pun}
                 alt=""
               />
             </div>
@@ -21,7 +23,7 @@ const AboutUs = () => {
         </div>
 
         <div className="heart">
-          <img src="/heart_img.png" alt="" />
+          <img src={aboutImages.heart} alt="" />
         </div>
 
         <div className="about-us-block second-block">
@@ -32,7 +34,7 @@ const AboutUs = () => {
             </div>
             <div className="photo">
               <img
-                src="https://love-site.s3.eu-west-3.amazonaws.com/photo_Minh.jpg"
+                src={aboutImages.mun}
                 alt=""
               />
             </div>
