@@ -3,7 +3,7 @@ import BasePopup from './BasePopup';
 const BirthdayPopup = () => (
   <BasePopup
     storageKey="hasSeenBirthdayPopup"
-    imageSrc="/poster_birthday.png"
+    imageSrc="/poster_birthday.webp"
     imageAlt="Birthday Poster"
     showFireworks={true}
   />
