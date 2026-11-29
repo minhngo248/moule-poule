@@ -201,7 +201,7 @@ Edit `src/data/portfolioData.js`:
 
 ```javascript
 {
-  image: 'https://love-site.s3.eu-west-3.amazonaws.com/category/photo.jpg',
+  image: 'https://love-site.s3.eu-west-3.amazonaws.com/category/photo.webp',
   category: 'normal', // or porto, geneve, azur, normandie, heheimg
   title: 'Pun',
   subtitle: 'Mun'

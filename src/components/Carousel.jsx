@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { carouselSlides } from '../data/imageData';
 
 const Carousel = () => {
   useEffect(() => {
@@ -9,28 +10,10 @@ const Carousel = () => {
     }
   }, []);
 
-  const slides = [
-    {
-      image: 'https://love-site.s3.eu-west-3.amazonaws.com/normal2025/IMG_1052.jpg',
-      title: 'MA BUNNN',
-      subtitle: 'Chụttt'
-    },
-    {
-      image: 'https://love-site.s3.eu-west-3.amazonaws.com/switzerland2025/DSCF0406.JPG',
-      title: 'HÍIIIII',
-      subtitle: 'Tụt'
-    },
-    {
-      image: 'https://love-site.s3.eu-west-3.amazonaws.com/porto2023/IMG_0945.jpg',
-      title: 'TRÒN TRON',
-      subtitle: 'Em là Bou mặt tròn, tròn tron trón tron'
-    }
-  ];
-
   return (
     <div id="carousel" className="carousel slide carousel-fade" data-ride="carousel">
       <ol className="carousel-indicators">
-        {slides.map((_, index) => (
+        {carouselSlides.map((_, index) => (
           <li
             key={index}
             data-target="#carousel"
@@ -40,7 +23,7 @@ const Carousel = () => {
         ))}
       </ol>
       <div className="carousel-inner">
-        {slides.map((slide, index) => (
+        {carouselSlides.map((slide, index) => (
           <div key={index} className={`item ${index === 0 ? 'active' : ''}`}>
             <div className="caption zoomIn wow animated">
               <h2>
